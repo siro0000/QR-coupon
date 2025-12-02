@@ -1,0 +1,17 @@
+function onScanSuccess(decodedText, decodedResult) {
+    document.getElementById("result").innerHTML =
+        "<h2>読み取ったQR:</h2>" + decodedText;
+
+    // QRの内容でクーポンを切り替える例
+    if (decodedText === "coupon1") {
+        document.getElementById("result").innerHTML += "<p>🥤 ドリンク100円引き！</p>";
+    } else if (decodedText === "coupon2") {
+        document.getElementById("result").innerHTML += "<p>🍔 ハンバーガー50円引き！</p>";
+    } else {
+        document.getElementById("result").innerHTML += "<p>❓ 未知のQRコードです</p>";
+    }
+}
+
+let html5QrcodeScanner = new Html5QrcodeScanner(
+    "reader", { fps: 10, qrbox: 250 });
+html5QrcodeScanner.render(onScanSuccess);

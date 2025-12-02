@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>QRクーポンアプリ</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/html5-qrcode"></script>
+</head>
+<body>
+
+  <h1>QRクーポンアプリ</h1>
+
+  <div style="width: 300px" id="reader"></div>
+  <div id="result"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
